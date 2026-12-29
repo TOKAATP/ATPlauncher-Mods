@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "minecraft": "1.20.1",
   "loader": "fabric",
   "files": [
@@ -308,6 +308,11 @@
       "name": "particular-1.1.1.jar",
       "size": 230403,
       "sha256": "c7ed60306572364383c71839d97523e2138b8e297aff22aaaafec9a334265dfe"
+    },
+    {
+      "name": "plasmovoice-fabric-1.20.1-2.1.17.jar",
+      "size": 12354369,
+      "sha256": "3c999d235e1c58001a3e8fd8ba46dde6b0d984f3e662806760153f294d9f4d3f"
     },
     {
       "name": "redeco-fabric-BETA-0.12-1.20.1.jar",
