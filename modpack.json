@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "1.0.4",
+  "version": "1.0.6",
   "minecraft": "1.20.1",
   "loader": "fabric",
   "files": [
@@ -30,9 +30,9 @@
       "sha256": "ae7fb9d35a3a9d9d4f2104aeae7b31a901c5e5842891e2edd9ddcc42c2646a38"
     },
     {
-      "name": "Controlling-fabric-1.20.1-12.0.2.jar",
-      "size": 122778,
-      "sha256": "f7bbb7e37f2118af29450ec468d3ce4ec2606fead2861f4092a43509c6803ed6"
+      "name": "Cluttered-2.1.0-1.20.1[Fabric].jar",
+      "size": 5363792,
+      "sha256": "452842ccd91866fb6b8051239673c9907d7c38a576c0506d0018e75b0ed5d888"
     },
     {
       "name": "Decorative_Pavers_1.20.1_NeoForge.jar",
@@ -70,6 +70,26 @@
       "sha256": "f38f6d724344395068f45243b9d902bc1bb6f6c6b1272c7f233146ad04ff56ca"
     },
     {
+      "name": "DiagonalFences-v8.1.5-1.20.1-Fabric.jar",
+      "size": 167185,
+      "sha256": "93a3776f38c760db0f74098580ce984e0f8f8e78a4df61b69f67c01e1eee5a61"
+    },
+    {
+      "name": "FarmersDelight-1.20.1-2.5.8+refabricated.jar",
+      "size": 6087360,
+      "sha256": "0742f4f6d3ddcd0dfacc6a9faa259eda3a9b98964ffa814d46c556952f296efe"
+    },
+    {
+      "name": "ForgeConfigAPIPort-v8.0.3-1.20.1-Fabric.jar",
+      "size": 396628,
+      "sha256": "337a8f6c5ba48ef3b3da828f4f6a75d0552ba33f48ce97d3195befdb570e427a"
+    },
+    {
+      "name": "FramedBlocksFabric-1.0.3-mc1.20.1-kilt-fix-ao.jar",
+      "size": 3641726,
+      "sha256": "1559e833549a8f80569e6ee753935089b3801637bcc6011a41c88d2ed905407a"
+    },
+    {
       "name": "GPUBooster-1.20-1.20.1-1.1.1.jar",
       "size": 65804,
       "sha256": "0fff60c14e9ec80aeea6d2014acfa59331340b4bf5a93dcfb8b55575307315a5"
@@ -78,6 +98,11 @@
       "name": "ImmediatelyFast-Fabric-1.5.6+1.20.4.jar",
       "size": 348868,
       "sha256": "fba407e34bde23a88433af1ee20a485212aeb9e4dde838bb664d5f08330dd71e"
+    },
+    {
+      "name": "Jade-1.20-Fabric-11.13.3.jar",
+      "size": 553868,
+      "sha256": "5a2830f6e5edabbb632c33eed5b9cabf45495ccb937c976a3656efe74a183375"
     },
     {
       "name": "Kilt-20.1.23.jar",
@@ -93,6 +118,11 @@
       "name": "Pehkui-3.8.3+1.14.4-1.21.jar",
       "size": 555041,
       "sha256": "3129e6fd47062007c815eebd1bd6739a8ecceacf5de2f74b22cce0b75fada75b"
+    },
+    {
+      "name": "PuzzlesLib-v8.1.36-1.20.1-Fabric.jar",
+      "size": 1084883,
+      "sha256": "ed24c24a1453edd183806e074527e8c85cc8397e6ccfcbec8e227fa32b24f92c"
     },
     {
       "name": "Searchables-fabric-1.20.1-1.0.3.jar",
@@ -130,6 +160,11 @@
       "sha256": "bd7a7032bedb2ff96c6991a846a44c857336a51442a105f5859017e8ba9d1321"
     },
     {
+      "name": "athena-fabric-1.20.1-3.1.2.jar",
+      "size": 74370,
+      "sha256": "da18e81a3b72263a67c40e325537c587b48fff2fabb625c612ca4d7c2f386ecd"
+    },
+    {
       "name": "bbb-1.20.1-fabric-1.0.2.jar",
       "size": 1794706,
       "sha256": "6a0743c5260449b86a6e9f8811beca72a80e4c7035fe1846166b72b99c2ddc41"
@@ -145,6 +180,11 @@
       "sha256": "ff7aacff591da1a0380e8cd9a896473fe7eee19ea87ec36ea766e22931890af7"
     },
     {
+      "name": "bf_blockpack-fabric-1.20.1-1.1.2.jar",
+      "size": 9718759,
+      "sha256": "5d964c07a4dcc10dc4489e4ab1ff0c3a77769ea0be5ed2e93c1412e43f00065b"
+    },
+    {
       "name": "c2me-fabric-mc1.20.1-0.2.0+alpha.11.18.jar",
       "size": 1426510,
       "sha256": "f97579cde7dc6837b30e7287b1da0e04eb31f77edc714d6adabbfdc5649833b9"
@@ -153,6 +193,16 @@
       "name": "carryon-fabric-1.20.1-2.1.6.jar",
       "size": 550318,
       "sha256": "8e30fb6d36bd04f43f6fa21223de397e734837d74ded51a74910c1886c373e57"
+    },
+    {
+      "name": "chipped-fabric-1.20.1-3.0.7.jar",
+      "size": 15057458,
+      "sha256": "b1af1f1a653a65b200c5fd547c59a97e176f6d5b2e41519596f7a30394d4f330"
+    },
+    {
+      "name": "chisel-fabric-2.0.1+mc1.20.1.jar",
+      "size": 8291484,
+      "sha256": "86680e862974821641595400b5aaa65b845bcd4c253a50a0e682f65d928f1cda"
     },
     {
       "name": "cloth-config-11.1.165-fabric.jar",
@@ -165,6 +215,11 @@
       "sha256": "4d6aeca33360bcfa3bdaa539323117c5a756a9f5ca2ca6332bc13ebe70bd9b58"
     },
     {
+      "name": "cryonicconfig-fabric-1.0.2+mc1.20.1.jar",
+      "size": 19896,
+      "sha256": "7afb0a91883619b541b7a700b36bfcb77d4fa3123a2906a3044c8dedaff98871"
+    },
+    {
       "name": "ctov-3.3.3.jar",
       "size": 4281222,
       "sha256": "ee347fefd8b5a2455b62100eac6b68d496bbbb3f1e2d35147294cbe4500124c6"
@@ -175,9 +230,24 @@
       "sha256": "1ea81b63b63d77f8db229e7b3143b6b1d206b934f933900513899c584ba3155d"
     },
     {
+      "name": "decocraft-3.0.6-1.20.1-fabric-kilt-fixed.jar",
+      "size": 92981130,
+      "sha256": "13437f6fe57571d5a0e31bddfbb89e8f836e63aae68a71d9cbea86f9d3b1ec9d"
+    },
+    {
+      "name": "decocraft-collection-1.0.4-fabric-1.20.1.jar",
+      "size": 46732622,
+      "sha256": "84b00f2ac222a1031460fb5dbaf6861625ae92d1873f9ae04143202e41cf5015"
+    },
+    {
       "name": "decorative_blocks-fabric-1.20.1-4.1.3.jar",
       "size": 546719,
       "sha256": "9273e91494670ddab6feaa6151df5a65c05966fe14306476e67ab77af37f4f72"
+    },
+    {
+      "name": "diegesis-fabric-1.20.1-1.0.0-beta.36.jar",
+      "size": 2166122,
+      "sha256": "46766ebf3e3dfd28a4d0474ebd98fd6d1c0456e13b5698619acb3420b6ada79c"
     },
     {
       "name": "dynamic-fps-3.11.4+minecraft-1.20.0-fabric.jar",
@@ -230,6 +300,11 @@
       "sha256": "2f226cebffc37bde33aa8e288589f0eadc03e7e689c38c4594f9dc96fd96520c"
     },
     {
+      "name": "framework-fabric-1.20.1-0.8.0.jar",
+      "size": 1496155,
+      "sha256": "fb35570ec10ad863a391c3da969d2555f72bb75aa02fc0d12c504f7362a00f7a"
+    },
+    {
       "name": "freecam-fabric-1.2.1+1.20.jar",
       "size": 1071661,
       "sha256": "9db032b3f5ee42d9178c19e633d5398d6a4674a3be66b98c50f65afb50ef604a"
@@ -245,6 +320,36 @@
       "sha256": "aa82c95a7394c5fd7278c8b89e3554bb24dae0c3e6e73282a7f19d8bb6bf4a71"
     },
     {
+      "name": "handson_delight-fabric-1.20.1-1.10.0.jar",
+      "size": 2019642,
+      "sha256": "1fffc32bb887c55fe07f91246ca215e3df408f46f57e2ce00f317545b1ef8604"
+    },
+    {
+      "name": "handson_fishing-fabric-1.20.1-1.3.0.jar",
+      "size": 1127591,
+      "sha256": "79a978f102c1d933b8619c3aa6497e3a47a026ef6ec80077956e5325da0fe777"
+    },
+    {
+      "name": "handson_food3d-forge-1.20.1-0.1.2.jar",
+      "size": 1694189,
+      "sha256": "f72d9c758cfb765b990fe195710f72bbb6e4815bdc2c0d1f8bff41d24fa1da3a"
+    },
+    {
+      "name": "handson_furniture-fabric-1.20.1-1.4.0.jar",
+      "size": 456417,
+      "sha256": "b3c7edff2a66eb6c8bafad266620308770faf814727882a3b0712093fc00bda7"
+    },
+    {
+      "name": "handson_letsdo-fabric-1.20.1-1.4.0.jar",
+      "size": 1306865,
+      "sha256": "11e77cb42ee938bd06fe2c02a5a5b050b568c4128417f8fe7ed35b07a5859ee1"
+    },
+    {
+      "name": "handson_vanilla-fabric-1.20.1-1.6.4.jar",
+      "size": 1067717,
+      "sha256": "d81af705293633eebc63d207d449911617429f05e46694cccc421868ab240fa3"
+    },
+    {
       "name": "homestyle-1.10.73-1.20.1-forge.jar",
       "size": 8363067,
       "sha256": "2c4e0ec1d9b08fee41d56d7dc8efbd1abd2c32967f834368cac422068cec08d0"
@@ -258,6 +363,16 @@
       "name": "iris-1.7.6+mc1.20.1.jar",
       "size": 2726899,
       "sha256": "9eb15e563e0c9ae6eff15b7863f8432dd290cf9f724c7373e9b15b14aa829ed5"
+    },
+    {
+      "name": "jei-1.20.1-fabric-15.75.0.244.jar",
+      "size": 6669563,
+      "sha256": "ce250df22d48d5c1229307e7f5fbe42b7bb7a2530e74622c299b8d85cbabf715"
+    },
+    {
+      "name": "kaleidoscopecookery-1.8.0-forge-mc1.20.1.jar",
+      "size": 4001414,
+      "sha256": "38b81a5eaa3565aa8dea4ef012c10046843fe2c339e6077d115edefbee3abd50"
     },
     {
       "name": "krypton-0.2.3.jar",
@@ -320,9 +435,19 @@
       "sha256": "5a709d84933d0add533898a33aaf1dfd898a021c650be54d5791ea067f3ba0ba"
     },
     {
+      "name": "medievalfurnishings-1.20.1-0.1.41-multiloader.jar",
+      "size": 24026360,
+      "sha256": "d518fbecc3ced9ea8fffefd03666133dc65d27d1997eee36132cccc6f3dd434a"
+    },
+    {
       "name": "memoryleakfix-fabric-1.17+-1.1.5.jar",
       "size": 49334,
       "sha256": "b8ac33d7262e019710dd25e454116616bc9ed1f714ed910594b28a4c1da5adde"
+    },
+    {
+      "name": "mezz_config-1.20.1-fabric-0.7.6.jar",
+      "size": 389181,
+      "sha256": "f6c84b0b9bc98cb27be1a0d64f6ecd84b5d4cf991340c6368cb60c502162bd8b"
     },
     {
       "name": "mixintrace-1.1.1+1.17.jar",
@@ -350,24 +475,19 @@
       "sha256": "938feec321861988545fc33393a30eca7f1fad8fa75f5d0c8f23c19820911af1"
     },
     {
-      "name": "particular-1.1.1.jar",
-      "size": 230403,
-      "sha256": "c7ed60306572364383c71839d97523e2138b8e297aff22aaaafec9a334265dfe"
-    },
-    {
-      "name": "plasmovoice-fabric-1.20.1-2.1.17.jar",
-      "size": 12354369,
-      "sha256": "3c999d235e1c58001a3e8fd8ba46dde6b0d984f3e662806760153f294d9f4d3f"
-    },
-    {
       "name": "redeco-fabric-BETA-0.12-1.20.1.jar",
-      "size": 2598969,
-      "sha256": "08acc917d841a586f8076722b14dc62f9bcd3b180d817c003e9431f0313aae9a"
+      "size": 2497504,
+      "sha256": "90c9dc785604579f55a6a0366d47fef5821ddf02d7fce23e88231a20c4092453"
     },
     {
       "name": "reeses_sodium_options-1.7.2+mc1.20.1-build.101.jar",
       "size": 77304,
       "sha256": "627b6b90e30d18de49dd8960afd5c8b530cf2c6f21b248d14a848d1023ff0bec"
+    },
+    {
+      "name": "refurbished_furniture-fabric-1.20.1-1.0.20.jar",
+      "size": 6670371,
+      "sha256": "0d285cd5f2b54d46b9cd3290d3228ec1b5364157067a511c0f3effd91afd08e3"
     },
     {
       "name": "resourcefullib-fabric-1.20.1-2.1.29.jar",
@@ -403,6 +523,11 @@
       "name": "starlight-1.1.2+fabric.dbc156f.jar",
       "size": 127368,
       "sha256": "2b4bb0256279b9edeec050ea02751119e4a7c6933a2b0d2905a72c56b14882d8"
+    },
+    {
+      "name": "supplementaries-1.20-3.1.44-fabric.jar",
+      "size": 13512312,
+      "sha256": "6a1fc8ad9ce0c4498d620837ba9f45f899b1329eda04b93ed1a6a98b83cf68c5"
     },
     {
       "name": "sushi_bar-0.2.2+1.20.jar",
